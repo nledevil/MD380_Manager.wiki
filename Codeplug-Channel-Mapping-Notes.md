@@ -1,4 +1,4 @@
-0: (Squelch, Auto Scan, Lone Worker / Analog,Digital)
+	0: (Squelch, Auto Scan, Lone Worker / Analog,Digital)
 	1st Digit:
 	4 Tight Squelch
 	5 Tight Squelch, Auto Scan
